@@ -1,4 +1,4 @@
-# Лабораторная работа №6 — вариант 10, класс «Сотрудник»
+﻿# Лабораторная работа №6 — вариант 10, класс «Сотрудник»
 
 **Студент:** Дейнекин Эльдар
 
@@ -122,7 +122,7 @@ Employee  (базовый класс, вариант 10)
 
 ```powershell
 cd C:\Users\Lenovo\OneDrive\Documents\deepseek-harness\default-workspace\labs\Lab-6
-C:\Users\Lenovo\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe lr6_10.py
+python lr6_10.py
 ```
 
 Короткий вариант (если `python` есть в `PATH`):
